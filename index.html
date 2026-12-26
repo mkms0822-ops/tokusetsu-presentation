@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>災害特設ページ 特別任務</title>
+<meta name="claude:search" content="災害特設ページを紹介するプレゼン用アプリ。開始ボタンを押すとオープニング動画と題名の読み上げが流れ、そのあと説明動画、プレゼン資料、デモ画面集を項目ごとに見られる。夜の町を照らすヘリコプターの絵と、救助隊のような橙色の画面。プレゼンテーション、スライド、紹介動画。">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:dark;--ink:#0d1318;--ink2:#18232b;--line:#34444f;--or:#f4511e;--pa:#f6f1e7;--dim:#b9c6cd;--d:"Dela","Dela Gothic One",sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}body{margin:0;background:var(--ink);color:var(--pa);font:17px/1.7 "BIZU","BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.2}
+button,.btn{font-family:inherit;font-weight:700;font-size:17px;line-height:1.3;color:inherit;background:none;border:2px solid currentColor;border-radius:4px;min-height:48px;padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.hot{background:var(--or);border-color:var(--or);color:var(--ink)}button.hot:hover{background:#ff6b3b;border-color:#ff6b3b}button:hover,.btn:hover{background:rgba(255,255,255,.12)}
+:focus-visible{outline:3px solid var(--pa);outline-offset:3px}[tabindex="-1"]:focus{outline:0}
+.tag{display:inline-block;background:var(--or);color:var(--ink);font-family:var(--d);padding:6px 16px;line-height:1.4}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#gate{position:fixed;inset:0;z-index:20;background:#05090c;display:grid;place-items:center;overflow:auto}
+#gate>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:82% 50%;opacity:.34}
+#gate>div{position:relative;text-align:center;padding:24px 16px;display:grid;gap:22px;justify-items:center}
+#gate h1{font-size:clamp(30px,5.4vw,60px)}#gate .tag{font-size:20px}
+#go{font-family:var(--d);font-weight:400;font-size:clamp(22px,3vw,30px);padding:18px 44px}
+#skip0{border:0;text-decoration:underline;text-underline-offset:5px}
+#op{position:fixed;inset:0;z-index:21;background:#000}#op video{width:100%;height:100%;object-fit:contain;display:block}
+#skip{position:absolute;right:max(16px,2vw);bottom:max(16px,2vw);background:rgba(5,9,12,.7)}
+#op.out{opacity:0;transition:opacity .7s}
+</style>
+<div id="gate"><img src="hero.jpg" alt=""><div>
+<span class="tag">特別任務</span><h1>災害特設ページ<br>プレゼンテーション</h1>
+<button id="go" class="hot">任務を開始する</button><p>音が出ます。音量をご確認ください。</p>
+<button id="skip0">オープニングを見ないで入る</button></div></div>
+<div id="op" hidden><video id="opv" src="opening.mp4" preload="auto" playsinline aria-label="オープニング動画。夜の町をヘリコプターが照らし、災害特設ページの題名が出る"></video><button id="skip">スキップ</button></div>
+
+<style>
+#home{background:var(--ink)}
+.hero{position:relative;min-height:min(84vh,860px);display:flex;align-items:center;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 46%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,14,19,.86),rgba(8,14,19,.4) 55%,rgba(8,14,19,0) 75%)}
+.hero>div{position:relative;z-index:1;width:100%;padding:48px max(5vw,16px,calc((100vw - 1240px)/2));display:grid;gap:20px;justify-items:start}
+.hero .tag{font-size:clamp(18px,2vw,26px)}.hero h1{font-size:clamp(44px,7.2vw,100px);line-height:1.08}.hero p{font-size:clamp(17px,1.7vw,23px);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}.band h2{font-size:clamp(28px,3.4vw,44px)}
+.main{background:var(--or);color:var(--ink)}
+.mat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:26px}
+.mat a{color:inherit;text-decoration:none;display:grid;gap:10px;align-content:start}.mat img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 0;display:block;background:var(--ink)}
+.mat h3{font-size:clamp(23px,2.3vw,31px)}.mat a:hover img{outline:6px solid var(--ink)}.mat p{font-weight:700}
+.mat :focus-visible,.items :focus-visible{outline-color:var(--ink)}
+.items{background:var(--pa);color:var(--ink)}
+.items ul{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+.items a{display:grid;gap:4px;padding:20px 12px;border-top:3px solid var(--ink);color:inherit;text-decoration:none;height:100%}.items a:hover{background:var(--or)}
+.items h3{font-size:clamp(22px,2.1vw,28px)}.items small{font-size:15px;font-weight:700;color:#8f2b09}.items a:hover small{color:var(--ink)}
+footer{padding:32px max(5vw,16px) 40px;color:var(--dim);font-size:15px}footer>*{max-width:1240px;margin:0 auto 8px}
+@media(max-width:760px){.mat,.items ul{grid-template-columns:minmax(0,1fr)}.hero{display:block;min-height:0}.hero>img{position:static;height:auto;aspect-ratio:4/3;object-position:92% 50%}.hero::after{display:none}.hero>div{padding:22px 16px 34px;gap:14px}}
+</style>
+<main id="home">
+<section class="hero"><img src="hero.jpg" alt="雨の夜、ヘリコプターの光が避難所の学校を照らしている絵"><div><span class="tag">特別任務</span><h1 id="top" tabindex="-1">災害特設<br>ページ</h1><p>必要な情報を、必要な人へ。</p>
+<div class="row"><button class="hot" data-to="movie">説明動画を見る</button><button id="again">オープニングをもう一度</button></div></div></section>
+<section class="band main"><h2>3つの資料</h2><div class="mat">
+<a href="#movie"><img src="t/movie.jpg" alt=""><h3>説明動画</h3><p>3分・字幕つき。14の場面から選べます。</p></a>
+<a href="#slides"><img src="t/s-01.jpg" alt=""><h3>プレゼン資料</h3><p>全22ページ。最初から順に見られます。</p></a>
+<a href="#screens"><img src="t/d-01.jpg" alt=""><h3>デモ画面集</h3><p>全26ページ。すべてのページに説明つき。</p></a></div>
+<p id="pdf" hidden style="margin-top:26px;font-weight:700">PDFで開く：<a href="pdf/presentation.pdf" target="_blank" style="color:inherit">プレゼン資料</a>　<a href="pdf/screens.pdf" target="_blank" style="color:inherit">デモ画面集</a></p></section>
+<section class="band items"><h2>項目から見る</h2><ul id="items"></ul></section>
+<footer><p>この画面はプレゼン用です。実際の災害情報ではありません。</p><p>資料の中の災害名・数字と、運営者以外の人物は架空です。ナレーションは合成音声です。</p><p>DWA防災情報センター（長岡京市認定 市民活動団体）</p></footer>
+</main>
+
+<style>
+.view{position:fixed;inset:0;z-index:5;background:var(--ink);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.bar{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:4px solid var(--or)}.bar>div{flex:1}.bar h2{font-size:clamp(18px,1.9vw,26px)}.bar p{font-size:clamp(14px,1.2vw,17px);line-height:1.45;color:var(--pa)}
+.bar button{flex:none;min-height:44px;padding:8px 14px;font-size:16px}
+#stage{overflow-x:auto;overflow-y:hidden;display:flex;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#stage::-webkit-scrollbar{display:none}
+#stage figure{flex:0 0 100%;height:100%;margin:0;scroll-snap-align:start;scroll-snap-stop:always;padding:12px;display:grid;place-items:center;overflow:hidden}
+#stage img{max-width:100%;max-height:100%;min-height:0;display:block;cursor:zoom-in}
+#stage figure.z{overflow:auto;display:block}#stage figure.z img{max-width:none;max-height:none;width:max(190%,1100px);cursor:zoom-out}
+.ctl{display:flex;gap:12px;align-items:center;padding:10px 16px;background:var(--ink2)}.ctl b{flex:none;min-width:4.6em;text-align:center;font-size:18px}
+.ctl button{min-width:88px;flex:none}
+#strip{flex:1;display:flex;gap:8px;overflow-x:auto;padding:4px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+#strip button{flex:none;min-width:0;min-height:0;width:98px;height:58px;padding:0;border:3px solid transparent;border-radius:0;overflow:hidden;opacity:.62;background:var(--ink)}#strip button[aria-current=true]{border-color:var(--or);opacity:1}#strip img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+#mv{display:grid;grid-template-columns:minmax(0,1fr) 330px;min-height:0}#mv video{width:100%;height:100%;object-fit:contain;background:#000;display:block;min-height:0}
+#chs{overflow-y:auto;margin:0;padding:8px;list-style:none;background:var(--ink2)}#chs button{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;justify-content:space-between;gap:12px;text-align:start;font-size:16px}#chs button[aria-current=true]{background:var(--or);color:var(--ink)}#chs span{font-weight:400;flex:none}
+@media(max-width:860px){#mv{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}#mv video{aspect-ratio:16/9;height:auto}#strip{display:none}.ctl{justify-content:space-between}.ctl button{flex:1}#full{display:none}.bar{flex-wrap:wrap;gap:8px 12px}.bar>div{order:3;flex:0 0 100%}#scene{margin-left:auto}}
+@media(max-height:520px){#strip{display:none}.ctl{justify-content:center;padding:6px 16px}.bar{padding:6px 16px}}
+</style>
+<section id="viewer" class="view" hidden aria-label="資料を見る画面"><div class="bar"><button class="back">一覧へ</button><div><h2 id="vt" tabindex="-1"></h2><p id="vp" aria-live="polite"></p></div><button id="scene" class="hot">動画で見る</button><button id="full">全画面</button></div>
+<div id="stage" tabindex="-1"></div><div class="ctl"><button id="prev">前へ</button><b id="num"></b><button id="next">次へ</button><div id="strip"></div></div></section>
+<section id="movie" class="view" hidden aria-label="説明動画"><div class="bar"><button class="back">一覧へ</button><div><h2 id="mt" tabindex="-1">説明動画</h2><p id="mp" aria-live="polite">場面名を押すと、そこから再生します。</p></div></div>
+<div id="mv"><video id="mvv" src="movie.mp4" poster="t/movie.jpg" controls playsinline preload="metadata"></video><ul id="chs"></ul></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),OFFLINE=true;
+const SL=["災害特設ページのご紹介", "災害のときの情報を、1か所で見られるようにします", "3つのサイトに、同じ内容が同時に出ます", "特設ページに載せる情報", "被害・支援・物資の状況がわかります", "被災した方の声を、確認してから載せます", "社協さまのページと受付窓口へ案内します", "1週間を過ぎた記事は、自動でArchiveに移ります", "管理画面は、選んで入れるだけで書けます", "管理できるのは、承認された人だけです", "運営チームは、話しながら画面を直せます", "チャットだけを、画面いっぱいに広げられます", "専用のチャットを使う理由", "急ぎの連絡は、名前を呼んでメールで知らせます", "安心して見てもらうための決まり", "安全のための仕組み", "システムの構成", "使っているツールとプログラム", "コードの例：操作のたびに、権限を確かめます", "おもな仕様", "社協さまにご相談したいこと", "いまの状況と、これからの進め方"],SC=["災害が起きると、3つのサイトに同じ赤い帯が出ます。", "命を守る行動が最初に出て、ボタンで知りたい情報へ移れます。", "届いた支援と、足りない物・余っている物がわかります。", "被災した方の声と、現地の様子や活動の報告を載せます。", "ボランティアの受付窓口と、お知らせ・記事へ案内します。", "ログインして声と写真を送れます。1週間後はArchiveへ移ります。", "パソコンでも、いま取ってほしい行動をいちばん上に出します。", "電話番号と項目のボタンから、知りたい情報をすぐに開けます。", "管理画面のメニューです。書きたい項目のボタンを押します。", "災害のタイトルは、リストから選ぶか、自由に入力できます。", "日時は、カレンダーから選んで入れます。", "記事のタイトルは、カテゴリーに合ったリストから選べます。", "届いた声は、内容を確かめてから「公開する」を押して載せます。", "物資の過不足を4段階で登録し、いつでも直せます。", "自由に書ける記事です。1日に5つまで載せられます。", "1週間を過ぎた記事は、自動でここに移ります。", "スマホでも、災害の種類やカテゴリーを選ぶだけで書けます。", "日時と写真を入れて公開できます。声の確認もスマホでできます。", "はじめての人は登録し、責任者が承認すると使えます。", "登録した人を、責任者が確かめて承認します。", "アイコンを押すと、その人のプロフィールが見られます。", "右にチャットを出し、話しながら画面を直せます。", "チャットは、左に寄せることもできます。", "チャットだけを、画面いっぱいに広げることもできます。", "スマホでは新着の知らせが出て、写真も送れます。", "＠で名前を呼ぶと、その人にメールで知らせが届きます。"];
+const CH=[['はじめに',0],['3つのサイト',10.57],['すぐに見つかる',21.87],['被害と物資',36.2],['被災した方の声',52.47],['受付窓口への案内',65.47],['管理画面',78.3],['使える人',87.07],['運営チームのチャット',95.6],['専用チャットの理由',105.33],['メールで知らせる',124.07],['システムの構成',133.77],['安全のための仕組み',146.77],['おわりに',164]];
+const TP=[
+['aim','ねらいと3つのサイト','1か所に書けば、3つのサイトに同じ内容が出ます。',[2,3],[1],1],
+['info','載せる情報','取ってほしい行動、被害、支援、物資をまとめます。',[4,5],[2,3,5,7,8],2],
+['voice','被災した方の声','運営が確認してから載せます。',[6],[4,6,13],4],
+['shakyo','社協さまの窓口','公式ページへ案内する形を、ご相談している段階です。',[7],[5],5],
+['admin','管理画面','選んで入れるだけで、記事が書けます。',[8,9],[9,10,11,12,14,15,16,17,18],6],
+['team','運営チーム','責任者が承認した人だけが使えます。',[10],[19,20,21],7],
+['chat','専用チャット','話しながら直し、急ぎのときはメールで知らせます。',[11,12,13,14],[22,23,24,25,26],8],
+['safety','決まりと安全性','確かめる仕組みと、まだできていないことです。',[15,16],[],12],
+['system','システムの構成','使っているツール、コードの例、おもな仕様です。',[17,18,19,20],[],11],
+['next','ご相談とこれから','社協さまにご相談したいことと、進め方です。',[21,22],[],null]];
+const p2=n=>String(n).padStart(2,'0'),sl=n=>['s-'+p2(n),SL[n-1],'s/'],sc=n=>['d-'+p2(n),SC[n-1],'d/'];
+$('items').innerHTML=TP.map(([k,n,d,a,b,c])=>`<li><a href="#t-${k}"><h3>${n}</h3><span>${d}</span><small>${['資料'+a.length+'ページ',b.length&&'画面'+b.length+'ページ',c!=null&&'動画'].filter(Boolean).join('・')}</small></a></li>`).join('');
+if(OFFLINE)$('pdf').hidden=false;
+const mmss=s=>Math.floor(s/60)+':'+p2(Math.floor(s%60));
+$('chs').innerHTML=CH.map(([n,s],i)=>`<li><button data-i="${i}">${n}<span>${mmss(s)}</span></button></li>`).join('');
+
+// オープニング
+const opv=$('opv'),op=$('op');let from=null;
+const enter=()=>{if(op.hidden&&$('gate').hidden)return;$('gate').hidden=true;opv.pause();op.classList.add('out');setTimeout(()=>{op.hidden=true;op.classList.remove('out')},700);route(true)};
+const play=()=>{$('gate').hidden=true;op.hidden=false;op.classList.remove('out');opv.currentTime=0;const p=opv.play();if(p)p.catch(()=>enter());$('skip').focus({preventScroll:true})};
+$('go').onclick=play;$('again').onclick=play;$('skip').onclick=enter;$('skip0').onclick=enter;opv.onended=enter;opv.onerror=()=>{if(!op.hidden)enter()};
+
+// 資料を見る
+const stage=$('stage');let list=[],cur=0,lock=0,ch=null;
+const mark=i=>{if(i<0||i>=list.length)return;cur=i;$('num').textContent=(i+1)+' / '+list.length;$('vp').textContent=list[i][1];$('prev').disabled=i===0;$('next').disabled=i===list.length-1;
+ [...$('strip').children].forEach((b,j)=>{b.setAttribute('aria-current',j===i)});const b=$('strip').children[i];if(b)$('strip').scrollTo({left:b.offsetLeft-$('strip').offsetLeft-$('strip').clientWidth/2+49});
+ for(const j of[i-1,i,i+1,i+2]){const m=stage.children[j]?.firstChild;if(m&&!m.src)m.src=m.dataset.src}};
+const goto=(i,quick)=>{if(i<0||i>=list.length)return;stage.children[cur]?.classList.remove('z');lock=Date.now()+(quick?60:500);mark(i);stage.scrollTo({left:i*stage.clientWidth,behavior:quick||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})};
+stage.addEventListener('scroll',()=>{if(Date.now()<lock)return;const i=Math.round(stage.scrollLeft/stage.clientWidth);if(i!==cur){stage.children[cur]?.classList.remove('z');mark(i)}},{passive:true});
+new ResizeObserver(()=>{if(!$('viewer').hidden&&list.length)goto(cur,true)}).observe(stage);
+stage.addEventListener('click',e=>{const m=e.target.closest('img');if(!m)return;const f=m.parentNode,r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;if(f.classList.toggle('z'))f.scrollTo(x*f.scrollWidth-f.clientWidth/2,y*f.scrollHeight-f.clientHeight/2)});
+const show=(t,l,c)=>{list=l;ch=c;cur=0;$('vt').textContent=t;$('scene').hidden=c==null;$('viewer').hidden=false;
+ stage.innerHTML=l.map(([k,n,d])=>`<figure><img data-src="${d}${k}.jpg" alt="${n}"></figure>`).join('');$('strip').innerHTML=l.map(([k,n],i)=>`<button data-i="${i}" aria-label="${i+1}ページ ${n}"><img src="t/${k}.jpg" alt="" loading="lazy"></button>`).join('');goto(0,true)};
+$('prev').onclick=()=>goto(cur-1);$('next').onclick=()=>goto(cur+1);$('strip').onclick=e=>{const b=e.target.closest('button');if(b)goto(+b.dataset.i)};
+let want=null;$('scene').onclick=()=>{want=ch;location.hash='movie'};
+const fs=()=>{const d=document;try{const p=d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen();p?.catch?.(()=>{})}catch{}};$('full').onclick=fs;if(!document.fullscreenEnabled)$('full').hidden=true;
+document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'全画面をやめる':'全画面'});
+
+// 説明動画
+const mv=$('mvv');let blob=null;
+// 途中からの再生に対応しない置き場所では、動画を丸ごと読み込んでから移動する
+const whole=()=>blob??=fetch('movie.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}).then(x=>new Promise(k=>{mv.addEventListener('loadedmetadata',k,{once:true});mv.src=URL.createObjectURL(x)})).catch(()=>{blob=null});
+const jump=i=>{const s=CH[i][1]+(i?.42:0),go=()=>{mv.currentTime=s;mv.play()?.catch(()=>{})},f=async()=>{const q=mv.seekable;if(s>0&&!(q.length&&q.end(q.length-1)>s)){$('mp').textContent='場面を準備しています…';await whole();$('mp').textContent=MP}go()};mv.readyState?f():(mv.addEventListener('loadedmetadata',f,{once:true}),mv.load())};
+const MP=$('mp').textContent;
+$('chs').onclick=e=>{const b=e.target.closest('button');if(b)jump(+b.dataset.i)};
+mv.addEventListener('timeupdate',()=>{let k=0;CH.forEach(([,s],i)=>{if(mv.currentTime>=s)k=i});[...$('chs').children].forEach((l,i)=>l.firstChild.setAttribute('aria-current',i===k))});
+
+// 画面の切り替え
+let homeY=0;const back=()=>{location.hash='home'};document.querySelectorAll('.back').forEach(b=>{b.onclick=back});
+document.querySelectorAll('[data-to]').forEach(b=>{b.onclick=()=>{location.hash=b.dataset.to}});
+function route(first){const h=location.hash.slice(1),t=TP.find(x=>'t-'+x[0]===h);
+ if(!$('home').hidden)homeY=scrollY;$('viewer').hidden=true;$('movie').hidden=true;mv.pause();
+ const sub=h==='movie'||h==='slides'||h==='screens'||t;$('home').hidden=!!sub;
+ if(h==='movie'){$('movie').hidden=false;$('mt').focus({preventScroll:true});if(want!=null){jump(want);want=null}}
+ else if(h==='slides')show('プレゼン資料',SL.map((_,i)=>sl(i+1)),null);
+ else if(h==='screens')show('デモ画面集',SC.map((_,i)=>sc(i+1)),null);
+ else if(t)show(t[1],[...t[3].map(sl),...t[4].map(sc)],t[5]);
+ else{scrollTo(0,homeY);$('top').focus({preventScroll:true})}
+ if(!$('viewer').hidden)$('vt').focus({preventScroll:true})}
+addEventListener('hashchange',()=>{if($('gate').hidden)route()});
+addEventListener('keydown',e=>{if(!op.hidden){if(e.key==='Escape')enter();return}if(!$('gate').hidden||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='Escape'&&$('home').hidden){back();return}if($('viewer').hidden)return;
+ const m={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(m){e.preventDefault();goto(cur+m)}else if(e.key==='Home')goto(0);else if(e.key==='End')goto(list.length-1);else if(e.key==='f')fs()});
+$('go').focus({preventScroll:true});
+}
+</script></body></html>
